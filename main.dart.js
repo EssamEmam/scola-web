@@ -131471,7 +131471,7 @@ n=k.r===0?"\u0645\u062b\u0627\u0644: 31205151234567":"\u0645\u062b\u0627\u0644: 
 m=A.E().$3$color$fontSize$letterSpacing(B.ep,13,0)
 l=A.eq(k.r===0?B.a8e:B.a8j,B.as,j,j)
 o=A.cF(j,B.aD,!1,j,!0,B.O,j,A.cL(),k.e,j,j,j,j,j,2,A.er(j,new A.e_(4,A.U(12),B.d5),j,j,j,j,j,j,!0,j,j,j,j,j,j,B.b1,!0,j,j,j,j,j,j,j,j,j,j,j,j,j,m,n,j,j,j,j,j,j,j,j,j,!0,!0,!1,j,l,j,j,j,j,j,j,j,j,j,j,j,j),B.W,!0,j,!0,j,!1,j,B.aE,j,j,p,j,B.dW,j,j,j,1,j,j,!1,"\u2022",j,j,j,new A.aWn(k),j,!1,j,j,!1,j,!0,j,B.at,j,j,j,j,j,j,j,j,j,j,j,o,!0,B.ay,j,B.aJ,j,j,j,j)
-p=A.p("\u0622\u062e\u0631 4 \u0623\u0631\u0642\u0627\u0645 \u0645\u0646 \u0647\u0627\u062a\u0641 \u0648\u0644\u064a \u0627\u0644\u0623\u0645\u0631 \u0627\u0644\u0645\u0633\u062c\u0644 (\u0627\u062e\u062a\u064a\u0627\u0631\u064a \u0644\u062a\u0639\u0632\u064a\u0632 \u0627\u0644\u062e\u0635\u0648\u0635\u064a\u0629)",j,j,j,j,A.E().$3$color$fontSize$fontWeight(B.a9,12.5,B.bc),j,j,j)
+p=A.p("\u0622\u062e\u0631 4 \u0623\u0631\u0642\u0627\u0645 \u0645\u0646 \u0647\u0627\u062a\u0641 \u0648\u0644\u064a \u0627\u0644\u0623\u0645\u0631 \u0627\u0644\u0645\u0633\u062c\u0644 (\u0644\u0644\u062a\u062d\u0642\u0642)",j,j,j,j,A.E().$3$color$fontSize$fontWeight(B.a9,12.5,B.bc),j,j,j)
 q=A.b([r],q)
 r=A.fk().$3$fontSize$fontWeight$letterSpacing(15,B.R,2)
 l=A.E().$3$color$fontSize$letterSpacing(B.ep,12.5,0)
